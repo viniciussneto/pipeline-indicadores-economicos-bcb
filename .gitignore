@@ -1,0 +1,28 @@
+# Ambiente virtual
+venv/
+env/
+.venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Dados gerados pelo pipeline (sao recriados ao rodar)
+data/bronze/*.json
+data/silver/*.parquet
+data/gold/*.duckdb
+
+# Mantem as pastas no Git mesmo vazias
+!data/bronze/.gitkeep
+!data/silver/.gitkeep
+!data/gold/.gitkeep
+
+# VSCode
+.vscode/
+
+# Streamlit
+.streamlit/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
